@@ -3,7 +3,7 @@
 
 ### APP首页
 热门文章接口：
-GET请求：/index/hot_articles
+``GET请求：/index/hot_articles
 
 热门话题接口：
 GET请求：/index/hot_topics
