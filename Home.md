@@ -1,2 +1,12 @@
 ### 轻闻 Server
-lightnews server 接口文档
+### lightnews server 接口文档
+
+### APP首页
+热门文章接口：
+GET请求：/index/hot_articles
+
+热门话题接口：
+GET请求：/index/hot_topics
+
+关注的话题的最新文章：
+GET请求：/index/followedArticles?deviceid=xxxx
