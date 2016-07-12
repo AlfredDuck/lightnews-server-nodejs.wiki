@@ -6,6 +6,9 @@
 `GET请求：/index/hot_articles`
 `返回值：
 {
+    picURL:'xxxx'
+    article_id:'xxxx'
+    title:'吴亦凡事件始末'
 }`
 
 热门话题接口：
