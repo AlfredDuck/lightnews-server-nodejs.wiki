@@ -4,9 +4,11 @@
 ### APP首页
 热门文章接口：
 `GET请求：/index/hot_articles`
-
+`返回值：
+{
+}`
 热门话题接口：
-GET请求：/index/hot_topics
+`GET请求：/index/hot_topics`
 
 关注的话题的最新文章：
-GET请求：/index/followedArticles?deviceid=xxxx
+`GET请求：/index/followedArticles?deviceid=xxxx`
