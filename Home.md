@@ -17,7 +17,18 @@ GET请求：/index/hot_articles/
 ```
 
 热门话题接口：
-`GET请求：/index/hot_topics`
+```
+GET请求：/index/hot_topics/
+返回值：
+{
+    errcode:'normal'/'err'
+    data:[{
+        picURL:'xxxx'
+        topic_id:'xxxx'
+        topic:'#吴亦凡艹粉#'
+    }]
+}
+```
 
 关注的话题的最新文章：
 `GET请求：/index/followedArticles?deviceid=xxxx`
