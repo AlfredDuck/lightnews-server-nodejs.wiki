@@ -7,6 +7,7 @@
 `返回值：
 {
 }`
+
 热门话题接口：
 `GET请求：/index/hot_topics`
 
