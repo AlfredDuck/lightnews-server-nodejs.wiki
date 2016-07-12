@@ -7,9 +7,12 @@
 GET请求：/index/hot_articles/
 返回值：
 {
-    picURL:'xxxx'
-    article_id:'xxxx'
-    title:'吴亦凡事件始末'
+    errcode:'normal'/'err'
+    data:[{
+        picURL:'xxxx'
+        article_id:'xxxx'
+        title:'吴亦凡事件始末'
+    }]
 }
 ```
 
