@@ -24,3 +24,8 @@ GET请求：/index/hot_articles/
 ```
 关注的话题的最新文章：
 `GET请求：/index/followedArticles?deviceid=xxxx`
+
+新浪微博登录
+```
+GET请求：/index/weibo_login?uid=xxxx&portrait=xxxx&nickname=xxxx
+```
